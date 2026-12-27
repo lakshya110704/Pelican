@@ -72,7 +72,7 @@ footer{border:solid transparent;border-width:0 var(--r) max(0px,var(--b) - 10px)
 .keys :is(#hop,#sprint){position:absolute;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%);flex:none}
 .keys #duck{flex:1;min-width:150px}}
 @media(max-height:480px){nav{flex-basis:300px}body:is([data-mode=play],[data-mode=over]) header{display:flex;align-items:center;gap:20px}#puff{margin:0}#puff i{width:120px}}
-/* the iPhone app has no Claude account, so no shared board */
+/* the iPhone app and plain web pages have no Claude account, so no shared board */
 [data-app] :is(#scores,#board){display:none!important}
 @media(max-height:480px){[data-app] #card:has(#run:not([hidden])){width:min(400px,calc(100% - 32px));grid-template-columns:1fr}}
 [data-app] body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
@@ -102,6 +102,7 @@ footer{border:solid transparent;border-width:0 var(--r) max(0px,var(--b) - 10px)
 </footer>
 <script>
 {
+if(!window.claude)document.documentElement.dataset.app??='web'; // outside Claude there is no shared board to show
 document.querySelector('link[media=print]').media='all'; // the font must not hold up the first picture when offline
 const $=i=>document.getElementById(i), cv=$('c');
 let g=cv.getContext('2d');

@@ -10,7 +10,7 @@ The whole game is one file, [index.html](index.html): plain JavaScript on a canv
 
 ## Play
 
-Open `index.html` in a browser.
+**[Play it in your browser](https://lakshya110704.github.io/Pelican/)**, on a computer or a phone. Or download `index.html` and open it.
 
 You ride until you run out of puff. Fish refill it. Hitting something costs puff and cuts your speed by 35%. The furthest ride wins, and the faster time breaks a tie.
 
@@ -39,7 +39,7 @@ The project file is generated from `ios/project.yml`. After changing that file, 
 
 ## Good to know
 
-- The shared leaderboard and the desktop Install button only work when the page is hosted as a Claude artifact. Anywhere else, the game keeps your own best on your device.
+- The shared leaderboard and the desktop Install button only work when the page is hosted as a Claude artifact. Anywhere else they are hidden, and the game keeps your own best on your device.
 - The Overpass typeface loads from Google Fonts. Without a connection, the game uses a system font.
 - There are no automated tests in this repository.
 
